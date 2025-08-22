@@ -1,0 +1,1 @@
+-- TODO: atomic stock decrement script
